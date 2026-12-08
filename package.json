@@ -1,0 +1,32 @@
+{
+  "name": "campus-connect-fullstack",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "seed:admin": "node scripts/seed-admin.js",
+    "dev:help": "node -e \"console.log('Run npm run server in terminal 1 and npm run dev in terminal 2.')\""
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.3",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.6.2",
+    "@reduxjs/toolkit": "^2.8.2",
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
